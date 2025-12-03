@@ -1,0 +1,229 @@
+.about_cycle img:first-of-type{
+    display: block;
+}
+.about_cycle img:last-of-type{
+        display: none;
+}
+@media screen and (max-width: 1700px){
+    .nav{
+        bottom: 30px;
+        left: 50%;
+        top: auto;
+        transform: translate(-50%, 0);
+        padding: 9px 30px;
+        text-align: center;
+        min-width: 320px;
+        box-shadow: 0px 4px 30px 0px #00000040;
+    }
+    .nav__menu{
+        flex-direction: row;
+    }
+    .nav__menu-item{
+        margin: 0 10px;
+    }
+    .nav__title {
+        margin-bottom: 10px;
+    }
+}
+@media screen and (max-width: 1550px){
+    
+    .header__content-right {
+        display: none;
+    }
+    .header__content-left {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .page-name{
+        display: none;
+    }
+    
+    .nav__menu-item:hover{
+        transform: rotateY(0deg);
+    }
+    .nav__menu-item__front{
+        display: none;
+    }
+    .nav__menu-item__back{
+        transform: rotateY(0deg)
+    }
+}
+
+@media screen and (max-width:900px){
+    .top-bar__form-body {
+        margin: 0 15px;
+    }
+    .top-bar__button{
+        width: 180px;
+    }
+    .top-bar__button::after{
+       right: 50%;
+       transform: translate(50%, -50%);
+       width: 80%;
+       text-align: center;
+    }
+    .top-bar__logo img{
+        height: 30px;
+    }
+    .top-bar__button::before{
+        display: none;
+    }
+    .header{
+        /*
+            ОБЯЗАТЕЛЬНО! При проверке ДЗ обратите внимание на то, чтобы ученик перенес изображение
+                из общей папки с изображениями в папку блока, как на примере ниже.
+        */
+        background: url('header/images/header-bg-mobile.png') center/cover no-repeat;
+    }
+    .header__content-left {
+        margin-left: 0;
+    }
+    .header__left-button {
+        background: var(--white-color);
+    }
+    .header__left-button:hover::before{
+        transform: translate(-50%, -50%);
+    }
+    .about__content{
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(9, 366px);
+        gap:20px;
+        grid-template-areas: 
+        'lay'
+        'lay'
+        'ic'
+        'frm'
+        'p1'
+        'cycl'
+        'cycl'
+        'grad'
+        'p2';
+        padding:15px;
+    }
+
+    .about__item {
+        padding: 30px;
+    }
+    .about_anim-circle {
+        display: none;
+    }
+    .about_layouts h2{
+        font-size: 2rem;
+    }
+    .about_layouts p{
+        font-size: 1rem;
+    }
+    .about_icons img{
+        width: 150px;
+    }
+    .about_picture1,  .about_picture2{
+        padding: 0;
+    }
+    .about_cycle{
+        flex-direction: column;
+        text-align: left;
+        align-items: flex-start;
+        justify-content: space-around;
+    }
+    .about_cycle img:first-of-type{
+        display: none;
+    }
+    .about_cycle img:last-of-type{
+        display: block;
+        height: 465px;
+        margin-left: auto;
+    }
+    .about_cycle h2{
+        flex-grow: 0;
+        order: 0;
+    }
+    .about_cycle p{
+        width: 100%;
+    }
+    
+    .portfolio__togglers{
+        flex-direction: column;
+        background: none;
+    }
+    .potrfolio__toggler-item {
+        background: var(--font-site-color);
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .portfolio__img-item {
+        width: 100%;
+        height: 5%;
+    }
+    .portfolio__images {
+        flex-direction: column;
+    }
+    .portfolio__r1:checked ~ .portfolio__images .portfolio__img-item:nth-of-type(1){
+        filter: brightness(1);
+        height: 100%;
+    }
+    .portfolio__r2:checked ~ .portfolio__images .portfolio__img-item:nth-of-type(2){
+        filter: brightness(1);
+        height: 100%;
+    }
+    .portfolio__r3:checked ~ .portfolio__images .portfolio__img-item:nth-of-type(3){
+        filter: brightness(1);
+        height: 100%;
+    }
+    .steges_one {
+        background: linear-gradient(227.5deg, #0BB6FF 5.18%, #F8964F 60%, #FF055F 100%);
+    }
+    .steges_five{
+        display: none;
+    }
+    .stages__content {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows:repeat(7, 181px) ;
+        gap: 20px;
+        grid-template-areas: 
+        'one'
+        'one'
+        'one'
+        'two'
+        'three'
+        'four'
+        'six'
+        ;
+        position: relative;
+        z-index: 1;
+    }
+    .stages__project{
+        position: relative;
+        background: linear-gradient(227.5deg, #0BB6FF 5.18%, #F8964F 60%, #FF055F 100%);
+        width: calc(100% - 25px);
+        padding:0 25px;
+        margin: 0 auto;
+    }
+    .stages__mobile{
+        width: 340px;
+        height: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .stages__step{
+        flex-direction: row;
+        width: calc(100% - 25px);
+        padding:0 25px;
+        margin: 0 auto;
+    }
+    .footer {
+        height: 1194px;
+        text-align: center;
+    }
+    .footer h2{
+        text-align: center;
+        width: 60%;
+    }
+    .footer h2:last-of-type, .footer p:last-of-type{
+       margin-top: 54px;
+    }
+   
+}
